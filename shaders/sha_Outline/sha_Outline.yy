@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"sha_Outline",
+  "name":"sha_Outline",
+  "parent":{
+    "name":"Shaders",
+    "path":"folders/Shaders.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}
